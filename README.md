@@ -8,7 +8,7 @@ I work from server and CDN logs. Before I say anything about how AI crawlers beh
 
 - [Half of "AI Bot" Traffic Is Not AI Bots](https://doi.org/10.5281/zenodo.24623956) - preprint, 2026. I verified 2.6 million requests that carried an AI crawler name on 13 production sites. 56% came from the company that runs the bot.
 - [What AI bots actually read on your website](https://mishamanko.com/research/what-ai-bots-actually-read) - what verified AI crawlers request: HTML, images, almost no RSS and almost no llms.txt.
-- [SEO vs AI visibility](https://mishamanko.com/seo-vs-ai-visibility) - the same 30 questions asked to ChatGPT and Google. 26% of the sites ChatGPT cited were in Google's top 10.
+- [Three of Four ChatGPT Sources Are Not on Google's First Page](https://doi.org/10.5281/zenodo.24943471) - preprint and dataset, 2026. The same 30 questions asked to ChatGPT and Google, three times each. 26% of the sites ChatGPT cited were in Google's top 10. [Write-up with charts](https://mishamanko.com/seo-vs-ai-visibility).
 - [All research posts](https://mishamanko.com/research)
 
 ## Tools
